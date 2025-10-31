@@ -1,5 +1,5 @@
 {
-  "name": "pdb-server",
+  "name": "@iflow-mcp/pdb-server",
   "version": "1.0.0",
   "description": "A comprehensive Model Context Protocol server for accessing Protein Data Bank (PDB) with 28 structural biology tools for protein structure analysis, validation, and comparison",
   "main": "build/index.js",
